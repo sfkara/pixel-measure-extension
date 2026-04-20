@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Pixel Measure Extension",
+  "version": "1.0",
+  "description": "A Chrome extension to measure pixels with a draggable rectangle feature.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  }
+}
